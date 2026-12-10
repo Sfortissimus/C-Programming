@@ -61,3 +61,23 @@
 **Слияние веток (`feature/uppercase` и `mybranch` в `master`):** выполнено fast-forward слияние `feature/uppercase`, удаление временной ветки и слияние `mybranch` в `master`.
 
 ![alt text](<Screenshot 2026-12-10 204006.png>)
+
+## Оценка 5
+
+**Возникновение merge-конфликта в `file.txt`:** при слиянии ветки `branch1` в `master` обе ветки изменили одну строку файла, что вызвало конфликт (`both modified: file.txt`).
+
+![alt text](<Screenshot 2026-12-10 211025.png>)
+![alt text](<Screenshot 2026-12-10 211039.png>)
+
+**Разрешение конфликта в `file.txt`:** маркеры конфликта удалены, обе строки сохранены в итоговом файле, выполнен коммит слияния и отправка на GitHub.
+
+![alt text](<Screenshot 2026-12-10 211211.png>)
+
+**Merge-конфликт в `mergesort.py`:** при слиянии `Mergesort-Impl` в `master` возникли конфликты в порядке объявления `left`/`right` и в имени переменной четвёртой части массива (`fourth` и `last`).
+
+![alt text](<Screenshot 2026-12-10 211703.png>)
+![alt text](<Screenshot 2026-12-10 212427.png>)
+
+**Разрешение конфликтов в `mergesort.py` и отправка на GitHub:** конфликты устранены, итоговый файл закоммичен и отправлен в ветку `master`.
+
+![alt text](<Screenshot 2026-12-10 212537.png>)
