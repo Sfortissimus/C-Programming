@@ -28,3 +28,28 @@
 
 **Возврат на `mybranch` и сравнение веток:** при переключении обратно на `mybranch` команда `ls` показывает, что `file2.txt` пропал из рабочей папки, а `git diff mybranch master` выводит разницу между ветками.
 ![alt text](image-8.png)
+
+## Оценка 4
+
+**Сравнение `git diff` и `git diff --staged`:** до `git add` изменения видны только в `git diff`, после индексации — только в `git diff --staged`.
+
+![alt text](<Screenshot 2026-12-10 203139.png>)
+![alt text](<Screenshot 2026-12-10 203150.png>)
+
+**Двойное состояние файла и `git restore --staged`:** после изменения проиндексированного файла `sort.c` отображается в `git status` дважды (`git diff` сравнивает рабочий каталог со *stage*, а `git diff --staged` — *stage* с последним коммитом). Команда `git restore --staged` отменяет индексацию.
+
+![alt text](<Screenshot 2026-12-10 203345.png>)
+![alt text](<Screenshot 2026-12-10 203410.png>)
+
+**Откат изменений рабочего каталога (`git restore`):** добавленная строка `printf` отменена командой `git restore sort.c`, файл вернулся к состоянию последнего коммита.
+
+![alt text](<Screenshot 2026-12-10 203554.png>)
+![alt text](<Screenshot 2026-12-10 203607.png>)
+
+**Работа с веткой `feature/uppercase`:** создана ветка `feature/uppercase`, содержимое `greeting.txt` изменено на `HELLO` и закоммичено.
+
+![alt text](<Screenshot 2026-12-10 203828.png>)
+
+**Слияние веток (`feature/uppercase` и `mybranch` в `master`):** выполнено fast-forward слияние `feature/uppercase`, удаление временной ветки и слияние `mybranch` в `master`.
+
+![alt text](<Screenshot 2026-12-10 204006.png>)
