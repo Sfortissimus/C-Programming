@@ -1,4 +1,4 @@
-##Приве, меня зову Слава.
+## Привет, меня зову Слава.
 
 <img width="447" height="447" alt="изображение" src="https://github.com/user-attachments/assets/58f5467f-539c-4948-96b4-1ab9361a490d" />
 
